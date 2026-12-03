@@ -1,0 +1,43 @@
+{
+  "id": "P01",
+  "title": "Competitor ads in Meta Ad Library",
+  "prompt": "List active ads for a sample page.",
+  "left_title": "Meta Ad Library manually",
+  "right_title": "Cursor + Ryze AI",
+  "left_steps": [
+    "Open the public Meta Ad Library",
+    "Search for the sample advertiser",
+    "Check which ads are active"
+  ],
+  "right_steps": [
+    "Install the plugin and sign in",
+    "Ask for active ads for the same page"
+  ],
+  "left_note": "Example advertiser and records.",
+  "right_note": "Documented connection. Same sample records.",
+  "right_kind": "documented",
+  "result_title": "Acme Bikes · sample page",
+  "rows": [
+    [
+      "Ads reviewed",
+      "3"
+    ],
+    [
+      "Active",
+      "2"
+    ]
+  ],
+  "evidence": "README.md; .cursor-plugin/plugin.json; mcp.json",
+  "icon": "meta.svg",
+  "left_action": "manual",
+  "files": [],
+  "left_origin": "Meta Ad Library",
+  "left_target": "Advertiser search",
+  "left_button": "Check active ads",
+  "right_actor": "Cursor",
+  "right_state": "Ryze Ad Library connected",
+  "right_button": "Search same advertiser",
+  "right_progress": "Looking up sample ads…",
+  "right_done": "2 active ads in sample",
+  "right_platform": "Meta Ad Library"
+}
